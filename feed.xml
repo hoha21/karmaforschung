@@ -8,10 +8,26 @@
     <atom:link href="https://karmaforschung.ch/feed.xml" rel="self" type="application/rss+xml"/>
     <!-- Wird von tools/sitemap_feed.py erzeugt; nicht von Hand bearbeiten -->
     <item>
+      <title>Jeder ist seines Karmas Schmied – Bericht von der Tagung vom 15. November</title>
+      <link>https://karmaforschung.ch/blog/2026-11-22-tagung-reinkarnation-karma.html</link>
+      <guid isPermaLink="true">https://karmaforschung.ch/blog/2026-11-22-tagung-reinkarnation-karma.html</guid>
+      <pubDate>Sun, 22 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Grundlagen</category>
+      <description>Bericht von der theosophischen Online-Tagung vom 15. November 2026 über Reinkarnation und Karma: drei Vorträge als Anregung für das eigene Denken.</description>
+    </item>
+    <item>
+      <title>Wiederkehr als Lernweg: Lessings Erziehung des Menschengeschlechts</title>
+      <link>https://karmaforschung.ch/blog/2026-11-22-lessing-erziehung.html</link>
+      <guid isPermaLink="true">https://karmaforschung.ch/blog/2026-11-22-lessing-erziehung.html</guid>
+      <pubDate>Sun, 22 Nov 2026 08:00:00 +0100</pubDate>
+      <category>Autoren</category>
+      <description>Wie Lessing 1780 die Wiederkehr des Einzelnen als Lernweg denkt: Strafe, Lohn und das Gute selbst, die Ungeduld des Schwärmers und das Lob des Vergessens.</description>
+    </item>
+    <item>
       <title>Reinkarnation, Karma und Gesellschaft</title>
       <link>https://karmaforschung.ch/blog/2026-11-13-karma-und-gesellschaft.html</link>
       <guid isPermaLink="true">https://karmaforschung.ch/blog/2026-11-13-karma-und-gesellschaft.html</guid>
-      <pubDate>Fri, 13 Nov 2026 15:00:00 +0100</pubDate>
+      <pubDate>Fri, 13 Nov 2026 08:00:00 +0100</pubDate>
       <category>Grundlagen</category>
       <description>Was Wissen und Forschung zu Reinkarnation und Karma für das Zusammenleben bedeuten können – und was Theosophen und Anthroposophen hier gemeinsam haben.</description>
     </item>

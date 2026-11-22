@@ -2,27 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://karmaforschung.ch/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://karmaforschung.ch/blog/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://karmaforschung.ch/literatur.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://karmaforschung.ch/ueber-mich.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://karmaforschung.ch/impressum.html</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-15</lastmod>
+  </url>
+  <url>
+    <loc>https://karmaforschung.ch/blog/2026-11-22-tagung-reinkarnation-karma.html</loc>
+    <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://karmaforschung.ch/blog/2026-11-22-lessing-erziehung.html</loc>
+    <lastmod>2026-11-22</lastmod>
+  </url>
+  <url>
+    <loc>https://karmaforschung.ch/blog/2026-11-13-karma-und-gesellschaft.html</loc>
+    <lastmod>2026-11-13</lastmod>
   </url>
   <url>
     <loc>https://karmaforschung.ch/blog/2026-11-08-begriffsgeschichte.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-08</lastmod>
   </url>
   <url>
     <loc>https://karmaforschung.ch/blog/2026-11-01-metabiografie.html</loc>
@@ -43,9 +55,5 @@
   <url>
     <loc>https://karmaforschung.ch/blog/2026-09-27-europaeische-karmaforschung.html</loc>
     <lastmod>2026-09-27</lastmod>
-  </url>
-  <url>
-    <loc>https://karmaforschung.ch/blog/2026-11-13-karma-und-gesellschaft.html</loc>
-    <lastmod>2026-11-13</lastmod>
   </url>
 </urlset>
