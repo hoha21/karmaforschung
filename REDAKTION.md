@@ -58,10 +58,10 @@ Claude veröffentlicht nie selbst: Claude committet und pusht nicht, das tut nur
 
 - Schweizer Rechtschreibung: **ss statt ß** (wie mysteriendramen.ch).
 - Anführungszeichen: deutsche „…“ (Hauskonvention wie auf mysteriendramen.ch).
-- Vor jeder Veröffentlichung wird der Skill **mysteriendramen-blog-lektorat** sinngemäss
+- Vor jeder Veröffentlichung wird der Skill **blog-redaktion** (früher mysteriendramen-blog-lektorat)
   angewendet (Sprachrichtigkeit, Stimme, Belegstatus).
 - Ich-Perspektive Alexanders; Ton zugänglich-essayistisch, nicht akademisch-schwer,
-  aber genau. Länge etwa 900–1500 Wörter.
+  aber genau. Länge etwa 1200–1800 Wörter.
 - Keine KI-Floskeln: keine Bedeutungsbehauptungen («spielt eine zentrale Rolle»),
   keine Meta-Floskeln («es ist wichtig zu betonen»), keine mechanischen
   Absatzanfänge («Zudem», «Darüber hinaus»), keine abgenutzten Metaphern.
